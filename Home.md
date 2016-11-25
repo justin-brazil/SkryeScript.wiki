@@ -1,6 +1,4 @@
-# SkryeScript
-
- ![A Script Organizer for the IT Professional](https://github.com/justin-brazil/SkryeScript/blob/master/Media/Splash2.jpg)
+![A Script Organizer for the IT Professional](https://github.com/justin-brazil/SkryeScript/blob/master/Media/Splash2.jpg)
 
 
 # About SkryeScript
