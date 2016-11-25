@@ -15,7 +15,7 @@ A free and open-source PowerShell GUI tool designed to manage libraries of scrip
 
 **Overview Video:**  https://vimeo.com/191584811  
 
-**Getting Started Guide:** [SkryeScript Documentation.pdf]( SkryeScript/SkryeScript Documentation.pdf )
+**Getting Started Guide:** [SkryeScript Documentation.pdf](SkryeScript/SkryeScript Documentation.pdf)
 
 **Packages** : Available as an executable, a compiled .PS1 script, or Sapien PowerShell Studio 2016 project files  
 
