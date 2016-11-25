@@ -9,9 +9,9 @@
 **License: ** GPLv3  
 
 
-**Overview Video: **  https://vimeo.com/191584811  
+**Overview Video:**  https://vimeo.com/191584811  
 
-**Getting Started Guide: **"SkryeScript Documentation.pdf"  
+**Getting Started Guide:** "SkryeScript Documentation.pdf"  
 
 
 # Files
