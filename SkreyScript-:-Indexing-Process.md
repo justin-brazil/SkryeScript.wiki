@@ -20,11 +20,13 @@ Additional information on JustML syntax can be found at: [the JustML project pag
 
 SkryeScript includes bundled templates for writing new scripts and functions - these include JustML headers by default.  Template files are located in the project folder : "Template - New Script.ps1" and "Template - New Function.ps1"
 
-# Index Method II - `#TAGS Line
+# Index Method II - #TAGS Line
 
 Simply add a `#TAGS line near the top of your scripts in order to create searchable/filterable tags.  
 
 This method works well but is much less robust than JustML headers.
+
+![Tagline Syntax](https://github.com/justin-brazil/SkryeScript/blob/master/Media/SkreyMS%20Tagline%20Syntax.png)
 
 # Index Method III -  By Filename
 
