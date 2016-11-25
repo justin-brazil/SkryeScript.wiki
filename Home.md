@@ -2,16 +2,38 @@
 
 ### _A Script Organizer for the IT Professional_
 
+
+# About SkreyScript
+
+A free and open-source PowerShell GUI tool designed to manage libraries of scripts and/or text files, with a number of features designed to streamline the scripting process.  
+
 **Author:** Justin Brazil  
 
 **Language:** PowerShell 5.0 Windows GUI form application  
 
-**License: ** GPLv3  
-
+**License:** GPLv3  
 
 **Overview Video:**  https://vimeo.com/191584811  
 
 **Getting Started Guide:** "SkryeScript Documentation.pdf"  
+
+**Packages** : Available as an executable, a compiled .PS1 script, or Sapien PowerShell Studio 2016 project files  
+
+**Built With** : PowerShell 5, GUI built with Sapien’s PowerShell Studio 2016  
+
+
+# Features
+
+SkryeScript is a rich GUI tool designed to catalog, tag, and manage text-based files and scripts.  It was built by an IT professional for IT professionals with the goal of streamlining the retrieval of script data from various sources, improve scripting workflows, and to standardize logging and output results across all scripts in order to create a consistent environment.
+
+* Creates a library of scripts out of multiple user-defined sources  
+* Allows tagging, searching, and filtering of indexed items  
+* 4 selectable modes:  All, Favorties, Logs, Results  
+* Programmable user-defined shortcut buttons, templates, and settings  
+* Provides standardized frameworks for logging, results, and notifications  
+* Displays your script’s output (logs and results)  
+
+Read the "SkryeScript Documentation.pdf" guide for a full overview and explanation of the functionality.
 
 
 # Files
@@ -27,31 +49,3 @@
 **Media** : Getting Started Guide, License, Release Notes
 
 
-ABOUT
-
-A free and open-source PowerShell GUI 
-tool designed to manage libraries of 
-scripts and/or text files, with a number 
-of features designed to streamline the 
-scripting process.  
-
-Targeted at IT professionals .
-
-Available as an executable or as 
-a .PS1 script, GPL v3 license
-
-Built using PowerShell 5, GUI built with 
-Sapien’s PowerShell Studio 2016
-
-WHAT IS IT?
-
-SkryeScript is a rich GUI tool designed to catalog, tag, and manage text-based files and scripts.  It was built by an IT professional for IT professionals with the goal of streamlining the retrieval of script data from various sources, improve scripting workflows, and to standardize logging and output results across all scripts in order to create a consistent environment.
-
-* Creates a library of scripts out of multiple user-defined sources
-* Allows tagging, searching, and filtering of indexed items
-* 4 selectable modes:  All, Favorties, Logs, Results
-* Programmable user-defined shortcut buttons, templates, and settings
-* Provides standardized frameworks for logging, results, and notifications
-* Displays your script’s output (logs and results)
-
-Read the "SkryeScript Documentation.pdf" guide for a full overview and explanation of the functionality.
