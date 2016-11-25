@@ -2,12 +2,17 @@
 
 ### _A Script Organizer for the IT Professional_
 
-**Author: **Justin Brazil
-**Language:**PowerShell 5.0 Windows GUI form application
-**License: **GPLv3
+**Author:** Justin Brazil  
 
-**Overview Video: **  https://vimeo.com/191584811
-**Getting Started Guide: **"SkryeScript Documentation.pdf"
+**Language:** PowerShell 5.0 Windows GUI form application  
+
+**License: ** GPLv3  
+
+
+**Overview Video: **  https://vimeo.com/191584811  
+
+**Getting Started Guide: **"SkryeScript Documentation.pdf"  
+
 
 # Files
 
