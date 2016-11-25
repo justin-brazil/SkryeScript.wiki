@@ -3,7 +3,7 @@
  ![A Script Organizer for the IT Professional](SkryeScript/Screenshot.png )
 
 
-# About SkreyScript
+# About SkryeScript
 
 A free and open-source PowerShell GUI tool designed to manage libraries of scripts and/or text files, with a number of features designed to streamline the scripting process.  
 
@@ -42,7 +42,7 @@ Read the "SkryeScript Documentation.pdf" guide for a full overview and explanati
 
 **SkryeScript 1.0.0.1 Installers** : x86 and x64 MSI packages that install SkryeScript as a regular Windows application to %PROGRAMFILES%
 
-**Skreyscript 1.0.0.1 No Install** : No executables to run, all scripts embedded into .ps1 files.  Download entire directory to desired location and execute "SkryeScript.NoInstall.ps1"
+**Skryescript 1.0.0.1 No Install** : No executables to run, all scripts embedded into .ps1 files.  Download entire directory to desired location and execute "SkryeScript.NoInstall.ps1"
 
 **SkryeScript 1.0.0.1 Project Files** : Original .PS1 scripts, Sapien PowerShell Studio 2016 files, and all required program files so that you can build from source.
 
