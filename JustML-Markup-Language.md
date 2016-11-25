@@ -1,4 +1,4 @@
-# JustML Markup Language
+# JustML Overview
 
 JustML is an original markup language created by Justin Brazil designed to allow the parsing, indexing, sorting, and rendering of structured data.  It is comprised of two components: a formalized header structure, and a structured text body syntax.
 
