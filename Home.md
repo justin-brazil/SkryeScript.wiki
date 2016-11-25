@@ -1,6 +1,6 @@
 # SkryeScript
 
- ![A Script Organizer for the IT Professional](https://github.com/justin-brazil/SkryeScript/blob/master/Screenshot.png)
+ ![A Script Organizer for the IT Professional](https://github.com/justin-brazil/SkryeScript/blob/master/Media/Splash2.jpg)
 
 
 # About SkryeScript
@@ -11,7 +11,7 @@ A free and open-source PowerShell GUI tool designed to manage libraries of scrip
 
 **Language:** PowerShell 5.0 Windows GUI form application  
 
-**License:** GPLv3  
+**License:** [GPLv3](https://github.com/justin-brazil/SkryeScript/blob/master/License) 
 
 **Overview Video:**  https://vimeo.com/191584811  
 
@@ -23,6 +23,8 @@ A free and open-source PowerShell GUI tool designed to manage libraries of scrip
 
 
 # Features
+
+ ![Screenshot](https://github.com/justin-brazil/SkryeScript/blob/master/Screenshot.png)
 
 SkryeScript is a rich GUI tool designed to catalog, tag, and manage text-based files and scripts.  It was built by an IT professional for IT professionals with the goal of streamlining the retrieval of script data from various sources, improve scripting workflows, and to standardize logging and output results across all scripts in order to create a consistent environment.
 
