@@ -34,12 +34,12 @@ The following represents a populated JustML header:
 `#####################SCRIPT_CONTROLS##  `  
 `#!#Name:  Exchange New User Creation Wizard`  
 `#!#Author:   Crusty D. SysAdmin`  
-`#!#Description:  PowerShell 4.0 function that allows the automated creation of new users in Exchange`  
+`#!#Description:  Automates the creation of new user mailboxes in Exchange`  
 `#!#Tags:  Exchange,User,New,2013,Mailbox,email,inbox,Microsoft,`  
 `#!#Type:  Function`  
-`#!#Product:   Exchange 2013`  
+`#!#Product:   Exchange 2013, PowerShell`  
 `#!#Modes:  Work,Scripting                 (used for programmatic targeting)`  
-`#!#Notes:  This script reduced the need to have an assistant Exchange admin on staff...`  
+`#!#Notes:  Requires PowerShell 4.0 or higher
 `#!#Link:  https://github.com`  
 `#!#Group:  Exchange Toolkit    (used to group multiple files together)`  
 `#!#Special:   Favorites,Universal    (Used for special file indicators)`  
