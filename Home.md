@@ -1,6 +1,6 @@
 # SkryeScript
 
- ![A Script Organizer for the IT Professional](SkryeScript/Screenshot.png )
+ ![A Script Organizer for the IT Professional](https://github.com/justin-brazil/SkryeScript/blob/master/Screenshot.png)
 
 
 # About SkryeScript
