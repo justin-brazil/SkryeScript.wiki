@@ -10,19 +10,19 @@ A JustML header can be added to the top of any text file in order to add detaile
 
 The following represents an empty JustML header:
 
-`#####################SCRIPT_CONTROLS##  `
-`#!#Name:  `
-`#!#Author:   `
-`#!#Description:  `
-`#!#Tags:  `
-`#!#Type:  `
-`#!#Product:   `
-`#!#Modes:  `
-`#!#Notes:  `
-`#!#Link:  `
-`#!#Group:  `
-`#!#Special:   `
-`####################/SCRIPT_CONTROLS##  `
+`#####################SCRIPT_CONTROLS##  `  
+`#!#Name:  `  
+`#!#Author:   `  
+`#!#Description:  `  
+`#!#Tags:  `  
+`#!#Type:  `  
+`#!#Product:   `  
+`#!#Modes:  `  
+`#!#Notes:  `  
+`#!#Link:  `  
+`#!#Group:  `  
+`#!#Special:   `  
+`####################/SCRIPT_CONTROLS##  `  
 
 Each of these fields can be populated with user-defined data designed to document, group, and tag the script programmatically and allow for comprehensive indexing.
 
