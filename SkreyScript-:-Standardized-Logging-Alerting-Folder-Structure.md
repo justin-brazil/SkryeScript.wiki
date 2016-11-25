@@ -20,4 +20,4 @@ INITIALIZE-LOGFILE:   Automatically creates and names log files using the above 
 RECORD-EVENT:   Handles all user notification, logging, and alerting functions
 
 
-Source files and additional project files can be found in [Initialize-Script Github repository.](https://github.com/justin-brazil/Initialize-Script)
+Source files and additional project files can be found in [the Initialize-Script Github repository.](https://github.com/justin-brazil/Initialize-Script)
